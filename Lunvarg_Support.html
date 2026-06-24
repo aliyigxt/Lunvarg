@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lunvarg Support</title>
+  <meta name="description" content="Support page for Lunvarg, a modern Moon observation and lunar planning app.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0d0f14;
+      --card: rgba(255, 255, 255, 0.07);
+      --card-border: rgba(255, 255, 255, 0.12);
+      --text: #f4f6fb;
+      --muted: #aeb6c7;
+      --accent: #d7defa;
+      --accent-soft: rgba(215, 222, 250, 0.12);
+      --shadow: rgba(0, 0, 0, 0.22);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f7f8fc;
+        --card: rgba(255, 255, 255, 0.82);
+        --card-border: rgba(20, 24, 35, 0.10);
+        --text: #151924;
+        --muted: #5f6878;
+        --accent: #24304f;
+        --accent-soft: rgba(36, 48, 79, 0.08);
+        --shadow: rgba(36, 48, 79, 0.10);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(135, 151, 214, 0.18), transparent 34rem),
+        radial-gradient(circle at bottom right, rgba(190, 198, 232, 0.13), transparent 32rem),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    main {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 56px 0;
+    }
+
+    .hero {
+      padding: 42px;
+      border: 1px solid var(--card-border);
+      border-radius: 32px;
+      background: var(--card);
+      box-shadow: 0 24px 70px var(--shadow);
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 650;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 720px;
+      font-size: clamp(2.35rem, 7vw, 5.2rem);
+      line-height: 0.95;
+      letter-spacing: -0.065em;
+    }
+
+    .intro {
+      max-width: 690px;
+      margin: 24px 0 0;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      border: 1px solid var(--card-border);
+      background: var(--accent);
+      color: var(--bg);
+    }
+
+    .button.secondary {
+      background: var(--accent-soft);
+      color: var(--text);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .section {
+      margin-top: 18px;
+      padding: 26px;
+      border: 1px solid var(--card-border);
+      border-radius: 26px;
+      background: var(--card);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 12px 0 0;
+      padding-left: 1.15rem;
+      color: var(--muted);
+    }
+
+    li + li {
+      margin-top: 8px;
+    }
+
+    .contact-line {
+      display: inline-flex;
+      margin-top: 12px;
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    .legal-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .legal-links a {
+      color: var(--muted);
+      text-decoration: none;
+      border-bottom: 1px solid currentColor;
+    }
+
+    @media (max-width: 760px) {
+      main {
+        width: min(100% - 24px, 920px);
+        padding: 28px 0;
+      }
+
+      .hero {
+        padding: 28px;
+        border-radius: 28px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 22px;
+      }
+
+      .actions {
+        flex-direction: column;
+      }
+
+      .button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">Lunvarg Support</p>
+      <h1 id="page-title">Need help with Lunvarg?</h1>
+      <p class="intro">
+        Lunvarg is a Moon observation and lunar planning app for exploring lunar phases,
+        Moon position, photography timing, saved observer locations, and local lunar alerts.
+        If something is not working as expected, you can contact support below.
+      </p>
+
+      <div class="actions" aria-label="Support actions">
+        <a class="button" href="mailto:aliyigxt@icloud.com?subject=Lunvarg%20Support%20Request">Contact Support</a>
+        <a class="button secondary" href="#troubleshooting">Troubleshooting</a>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Support topics">
+      <article class="section">
+        <h2>Subscription Help</h2>
+        <p>
+          Premium purchases, renewals, cancellations, refunds, and billing are managed through
+          the App Store. You can manage your subscription from your Apple ID subscription settings.
+        </p>
+      </article>
+
+      <article class="section">
+        <h2>Location Features</h2>
+        <p>
+          Moonrise, Moonset, compass direction, visibility, and planning tools may need location
+          permission or a saved observer location for more relevant results.
+        </p>
+      </article>
+
+      <article class="section">
+        <h2>Local Alerts</h2>
+        <p>
+          Lunar alerts use iOS local notifications. Delivery can be affected by notification
+          permission, Focus mode, device settings, time zone, and system behavior.
+        </p>
+      </article>
+    </section>
+
+    <section id="troubleshooting" class="section">
+      <h2>Quick Troubleshooting</h2>
+      <ul>
+        <li>Make sure Lunvarg is updated to the latest version available on the App Store.</li>
+        <li>Check Location permission if Moon position or visibility results look incorrect.</li>
+        <li>Check Notification permission if local lunar alerts are not appearing.</li>
+        <li>Use Restore Purchases inside the app if Premium access does not appear after purchase.</li>
+        <li>Confirm your device date, time, and time zone settings are correct.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Contact</h2>
+      <p>
+        For support, bug reports, or account/profile deletion questions, email:
+      </p>
+      <a class="contact-line" href="mailto:aliyigxt@icloud.com?subject=Lunvarg%20Support%20Request">
+        aliyigxt@icloud.com
+      </a>
+    </section>
+
+    <section class="section">
+      <h2>Important Note</h2>
+      <p>
+        Lunvarg is designed for lunar observation planning, photography planning, and educational
+        exploration. Real-world visibility can be affected by weather, clouds, terrain, buildings,
+        light pollution, device location accuracy, device settings, and local conditions.
+      </p>
+    </section>
+
+    <footer class="footer">
+      <p>© 2026 Ali Yiğit. All rights reserved.</p>
+      <nav class="legal-links" aria-label="Legal links">
+        <a href="https://aliyigxt.github.io/Lunvarg/Lunvarg_Privacy_Policy.txt">Privacy Policy</a>
+        <a href="https://aliyigxt.github.io/Lunvarg/Lunvarg_Terms_of_Use.txt">Terms of Use</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>
