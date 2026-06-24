@@ -1,0 +1,424 @@
+Terms of Use / End User License Agreement for Lunvarg
+
+Last updated: June 24, 2026
+
+These Terms of Use / End User License Agreement (“Terms”) govern your use of Lunvarg (“the App”, “Lunvarg”, “we”, “our”, or “us”). By downloading, accessing, purchasing, subscribing to, or using the App, you agree to these Terms.
+
+If you do not agree to these Terms, do not use the App.
+
+1. Developer
+
+The App is provided by:
+
+Ali Yiğit
+Email: [aliyigxt@icloud.com](mailto:aliyigxt@icloud.com)
+
+2. License
+
+Lunvarg is licensed to you, not sold.
+
+Subject to these Terms, you are granted a limited, personal, non-transferable, non-exclusive, revocable license to use the App on Apple-branded devices that you own or control, in accordance with Apple’s App Store rules, Apple Media Services terms, and applicable Apple terms.
+
+You may not:
+
+* Copy, resell, rent, lease, sublicense, distribute, or redistribute the App
+* Reverse engineer, decompile, disassemble, modify, or attempt to extract the source code of the App
+* Circumvent subscription, entitlement, security, technical, or access restrictions
+* Use the App for unlawful, harmful, abusive, fraudulent, misleading, or rights-infringing purposes
+* Use the App in a way that may damage, overload, interfere with, or misuse Apple services, StoreKit, App Store systems, iOS, device services, or other systems
+* Use the App to create, support, or distribute competing products by copying the App’s structure, design, calculations, workflows, text, feature organization, or interface behavior
+
+All rights not expressly granted to you are reserved by the developer.
+
+3. Local app profile, not a server account
+
+Lunvarg does not provide a custom server-based account system.
+
+Any “account”, “profile”, “local account”, or “delete account” wording inside the App refers to your local app profile and related local app data.
+
+The developer does not operate a separate account server and does not control your Apple ID, iCloud account, App Store account, device settings, iOS settings, subscription settings, payment method, Family Sharing settings, or Apple-controlled systems.
+
+4. App functionality
+
+Lunvarg may include Moon observation, lunar planning, lunar phase, lunar calendar, Moon position, Moonrise, Moonset, Moon compass, saved observer locations, Moon photography planning, dark sky planning, golden hour and blue hour planning, Full Moon Almanac, lunar nodes, eclipse candidate exploration, local lunar alerts, interactive 3D Moon view, profile, selected profile image, subscription, and Premium feature functionality.
+
+The App is provided for general lunar observation planning, photography planning, educational exploration, and personal interest purposes only.
+
+The App is not:
+
+* An official astronomical observatory
+* An official eclipse bulletin
+* A weather service
+* A navigation tool
+* An aviation, maritime, emergency, rescue, or safety-critical tool
+* A scientific certification tool
+* A legal, financial, medical, professional, or mission-critical advisory service
+
+You are responsible for how you use the App, how you interpret the App’s outputs, and any decisions you make based on the App.
+
+5. Lunar calculations and astronomy estimates
+
+Lunvarg may calculate or display lunar phase, illumination, lunar age, distance, apparent size, altitude, azimuth, compass direction, horizon visibility, Moonrise, Moonset, highest point, above-horizon duration, event timelines, lunar calendar entries, yearly planning results, dark sky windows, lunar nodes, and eclipse candidate information.
+
+These outputs are estimates based on the App’s local calculation models and available device/user settings. They may be incomplete, approximate, delayed, outdated, unavailable, or inaccurate.
+
+The developer cannot guarantee that any lunar phase, Moon position, Moonrise time, Moonset time, altitude, azimuth, visibility result, compass result, eclipse candidate, event timing, dark sky window, photography window, or related planning result will be exact or suitable for your specific location, device, weather, terrain, or purpose.
+
+You should verify important astronomical, eclipse, photography, travel, safety, or professional decisions through official, professional, local, or specialized sources.
+
+6. Eclipse Candidate Finder
+
+Lunvarg may include an Eclipse Candidate Finder or similar lunar eclipse planning feature.
+
+This feature is an offline planning model. It is not an official eclipse prediction service, official astronomical bulletin, professional observatory product, or scientific certification source.
+
+Eclipse candidate results may be affected by approximation limits, observer location, time zone, device date/time settings, horizon assumptions, local visibility, atmospheric conditions, terrain, buildings, and other real-world factors.
+
+The developer cannot be held responsible for missed eclipses, incorrect eclipse expectations, unsuitable observation plans, travel decisions, photography losses, business losses, academic losses, or other consequences caused by relying on eclipse candidate outputs.
+
+7. Location, observer location, and saved places
+
+Lunvarg may use observer location data when you choose to use location-based lunar features.
+
+Location-based features may depend on:
+
+* iOS location permission
+* Device location accuracy
+* GPS, Wi-Fi, cellular, or Apple location behavior
+* Your selected or saved observer location
+* Time zone and date settings
+* Device settings
+* Regional availability
+* Hardware limitations
+* Operating system behavior
+
+If location access is denied, limited, unavailable, inaccurate, or technically fails, the App may use a default observer location, manually saved observer location, or previously stored observer location where available. Results based on default, manually entered, saved, outdated, or inaccurate observer locations may not match your real physical location.
+
+If you save observer locations, you are responsible for the names and coordinates you enter. Do not store sensitive personal information in saved place names.
+
+The developer cannot be held responsible for inaccurate calculations, wrong visibility expectations, wrong compass direction, missed events, travel issues, observation failure, photography loss, or other consequences caused by incorrect, unavailable, outdated, denied, limited, or user-selected location data.
+
+8. Compass, gyroscope, orientation, and device sensors
+
+Lunvarg may use device orientation, gyro, compass, or related device behavior for Moon interaction, direction, or viewing features.
+
+Device sensors may be affected by hardware quality, calibration, magnetic interference, device case materials, nearby electronics, buildings, vehicles, operating system behavior, user handling, or permission/system limitations.
+
+The App’s compass, direction, gyro, orientation, and visual alignment features are for planning and general guidance only. They must not be used for navigation, safety-critical decisions, aviation, maritime use, emergency decisions, or professional measurement.
+
+The developer cannot be held responsible for wrong direction, wrong orientation, sensor drift, calibration issues, magnetic interference, hardware limitations, or consequences caused by relying on device sensor outputs.
+
+9. Moon photography planning
+
+Lunvarg may include Moon photography planning, dark sky windows, golden hour and blue hour planning, direction guidance, altitude context, illumination context, and timing suggestions.
+
+Photography planning outputs are estimates and do not guarantee a successful photo, visible Moon, clear sky, suitable exposure, good composition, correct lens choice, correct camera settings, safe shooting conditions, or professional result.
+
+Real-world photography results may be affected by:
+
+* Weather
+* Clouds
+* Fog
+* Smoke
+* Atmospheric conditions
+* Terrain
+* Buildings
+* Light pollution
+* Camera hardware
+* Lens choice
+* Exposure settings
+* User skill
+* Device limitations
+* Local safety conditions
+* Location accuracy
+* Time zone settings
+
+The developer cannot be held responsible for failed photos, missed shots, unsuitable conditions, travel costs, equipment costs, business losses, client losses, or other consequences caused by relying on photography planning outputs.
+
+10. Local lunar alerts and notifications
+
+Lunvarg may use local notifications for lunar alerts, reminders, or event-related notifications.
+
+Local notifications depend on iOS, device settings, notification permissions, Focus modes, Do Not Disturb settings, battery settings, Low Power Mode, time zone settings, calendar/time settings, device state, operating system behavior, and Apple-controlled notification delivery.
+
+The developer cannot be held responsible for missed, delayed, duplicated, hidden, silenced, inaccurate, or failed notifications caused by iOS, device settings, permissions, Apple system behavior, user actions, device state, battery state, time settings, or other factors outside the developer’s control.
+
+Local lunar alerts should not be relied upon as the only method for important observation, travel, professional, event, or time-sensitive decisions.
+
+11. Selected photo and profile image
+
+Lunvarg may allow you to choose a profile image using Apple’s photo selection tools.
+
+You are responsible for the images you select, import, use, display, delete, or expose inside the App.
+
+The developer cannot be held responsible for user-selected content, image quality, accidental imports, accidental deletions, image permission behavior, photo picker behavior, Apple photo library controls, device storage issues, or external consequences of using a selected image.
+
+12. User content and local profile data
+
+You are responsible for any profile information, saved place names, selected image, observer location names, or other content you create, enter, import, store, edit, delete, or manage inside the App.
+
+You agree not to use the App to create, store, or process content that is unlawful, harmful, abusive, defamatory, infringing, misleading, or otherwise violates the rights of others.
+
+The developer cannot be held responsible for user-created content, user-entered coordinates, profile names, saved place names, accidental deletion, incorrect entry, or consequences caused by your own app inputs.
+
+13. No sole source and no sole storage
+
+The App should not be used as the sole source for important, sensitive, legal, financial, medical, academic, business-critical, emergency, safety-critical, navigation-critical, scientific, aviation, maritime, travel-critical, professional observatory, or mission-critical information.
+
+The App should not be used as the sole storage location for important information.
+
+Users are responsible for maintaining separate backups and verifying important information through appropriate external sources.
+
+14. Sensitive and regulated information
+
+Lunvarg is not designed for storing highly sensitive, regulated, emergency, legal, medical, financial, confidential business, or mission-critical information.
+
+Users are responsible for deciding what information they enter, save, expose, or manage inside the App.
+
+15. Device storage, backup, restore, and data loss
+
+Lunvarg may store local app data on your device. Apple-managed device backups or iCloud backups may include certain local app data depending on your Apple ID, iCloud, backup, and device settings.
+
+The developer does not control Apple iCloud, Apple ID, Apple servers, Apple account status, device backup behavior, iCloud storage limits, backup timing, restore timing, network availability, device storage, device settings, iOS behavior, or Apple service availability.
+
+Data loss, backup failure, restore failure, synchronization delay, incomplete backup, incomplete restore, device failure, operating system behavior, permission settings, user action, accidental deletion, app deletion, app reset, offline usage, storage limits, Apple ID issues, or Apple service interruptions may cause data to be unavailable, delayed, incomplete, overwritten, corrupted, or lost.
+
+The developer cannot be held responsible for data loss, backup failure, restore failure, unavailable data, delayed data, corrupted data, overwritten data, incomplete deletion, delayed deletion, or related damage caused by Apple services, device behavior, user actions, network conditions, permissions, operating system behavior, app deletion, app reset, offline use, insufficient storage, or other factors outside the developer’s control.
+
+You are responsible for maintaining your own important backups and for managing your Apple ID, iCloud settings, device backups, device storage, and device settings.
+
+16. Deleting local app data
+
+Lunvarg may include a delete/reset flow for local app profile data and related app data.
+
+Because the App does not use a custom backend account system, “Delete Local Account” or similar wording refers to deleting local app profile data and related local app data from the device.
+
+Deleting local app data may not immediately delete copies that exist in Apple-managed device backups, iCloud backups, or other Apple-controlled systems. You may also manage device backups and iCloud data through your Apple ID, iCloud, and device settings where available.
+
+If your device is offline, low on storage, restricted by system settings, affected by Apple service availability, or interrupted during deletion, deletion, backup, restore, or synchronization behavior may not complete immediately or may not behave as expected.
+
+17. Subscriptions, payments, billing, and refunds
+
+Lunvarg may offer paid Premium features through Apple StoreKit and the App Store.
+
+Payment processing, billing, subscription renewal, cancellation, taxes, pricing, refund decisions, chargebacks, Family Sharing behavior where applicable, regional price changes, currency conversion, payment authorization, payment failure, trial eligibility, offer eligibility, and financial transaction handling are managed by Apple App Store and StoreKit.
+
+The developer does not process payment card details, does not store payment card details, does not control Apple’s billing systems, does not control Apple refund decisions, does not control App Store tax handling, and does not control Apple subscription cancellation or renewal systems.
+
+To the maximum extent permitted by applicable law, the developer cannot be held responsible for Apple-managed payment, billing, renewal, cancellation, refund, tax, pricing, eligibility, currency conversion, App Store account, StoreKit, Apple ID, Family Sharing, payment method, or financial transaction processes.
+
+Users are responsible for managing their Apple ID, App Store account, Family Sharing settings, region settings, payment method, subscription status, refund requests, billing information, and device settings.
+
+Deleting the App does not necessarily cancel your subscription. Subscriptions must be managed and canceled through Apple’s subscription management tools.
+
+18. Premium access and entitlement
+
+Premium access depends on Apple StoreKit, App Store purchase status, subscription status, Apple ID state, regional availability, payment status, transaction availability, device state, network availability, and Apple system behavior.
+
+The App may store or check entitlement state to unlock Premium features. This entitlement state may become unavailable, delayed, outdated, or incorrect due to Apple service delays, device issues, network conditions, StoreKit behavior, payment issues, or user account changes.
+
+The developer cannot be held responsible for delayed Premium access, failed entitlement refresh, subscription state mismatch, App Store account issues, StoreKit outages, regional restrictions, Apple ID issues, payment failures, restore failures, or Apple-controlled subscription behavior.
+
+19. Premium feature changes
+
+Premium features may be modified, added, removed, renamed, limited, replaced, suspended, or discontinued over time for technical, legal, performance, security, product, business, or App Store compliance reasons.
+
+A subscription provides access to the Premium features available at the relevant time. It does not guarantee that every feature, design, limit, workflow, calculation model, screen, or capability will remain unchanged permanently.
+
+The developer cannot be held responsible for loss, inconvenience, subscription dissatisfaction, workflow changes, unavailable Premium features, modified Premium features, removed Premium features, or changes to Premium limits caused by app updates, legal requirements, business decisions, App Store compliance, technical limitations, Apple platform behavior, or product decisions.
+
+20. Apple ID and App Store responsibility
+
+Users are responsible for managing their Apple ID, App Store account, Family Sharing settings, region settings, payment method, subscription status, refund requests, billing information, and device settings.
+
+The developer cannot be held responsible for problems caused by Apple ID issues, App Store account issues, payment method issues, region changes, Family Sharing behavior, subscription management errors, Apple-controlled account restrictions, or Apple-controlled App Store behavior.
+
+21. Apple services and platform behavior
+
+The App may rely on Apple frameworks and services, including iOS, StoreKit, App Store, local notifications, Core Location, photo picker, device storage, device sensors, and Apple-managed backup systems.
+
+Apple services are governed by Apple’s own terms, policies, infrastructure, account rules, availability, and privacy practices.
+
+The developer cannot be held responsible for Apple service interruptions, Apple policy changes, Apple account issues, App Store issues, StoreKit issues, payment issues, refund decisions, tax handling, location service issues, notification issues, photo picker behavior, device backup behavior, sensor behavior, or any other Apple-controlled process.
+
+22. No third-party advertising or analytics
+
+Lunvarg does not use third-party advertising SDKs, third-party analytics SDKs, third-party crash analytics SDKs, or cross-app tracking.
+
+Apple may provide developers with crash or diagnostic information if you have enabled sharing diagnostics with app developers in your Apple device settings. This is controlled by Apple and your device settings.
+
+23. User screenshots, recordings, and manual sharing
+
+Users are responsible for any screenshots, screen recordings, manual copying, external disclosure, or manual sharing of content, calculations, profile information, saved locations, images, screens, or outputs they create, store, view, or expose through the App.
+
+The developer cannot be held responsible for user-initiated sharing, screenshots, recordings, copying, disclosure, accidental sharing, unauthorized access caused by user actions, or external use of app content after the user shares or exposes it.
+
+24. No guarantee of uninterrupted service
+
+The App is provided on an “as is” and “as available” basis.
+
+The developer does not guarantee that the App will be uninterrupted, error-free, bug-free, secure, compatible with every device, compatible with every iOS version, scientifically exact, visually exact, calculation-perfect, or free from data loss.
+
+Features may fail, be delayed, behave differently, or become unavailable due to:
+
+* iOS changes
+* Apple policy changes
+* App Store behavior
+* StoreKit behavior
+* Device settings
+* Permissions
+* Network availability
+* Storage limits
+* Battery settings
+* User actions
+* Regional restrictions
+* Hardware limitations
+* Sensor limitations
+* Operating system bugs
+* Time zone settings
+* Location accuracy
+* App updates
+* Migrations
+* Product decisions
+* Legal or compliance requirements
+
+25. App updates, migrations, and compatibility
+
+App updates, data migrations, iOS updates, Apple policy changes, device limitations, interrupted updates, insufficient storage, or unsupported devices may affect app behavior, data availability, feature availability, entitlement status, calculation behavior, design, or compatibility.
+
+The developer cannot be held responsible for issues caused by update failures, interrupted updates, migration failures, unsupported devices, insufficient storage, operating system changes, Apple policy changes, or compatibility limitations.
+
+Users are responsible for keeping their device, iOS version, Apple ID, App Store account, storage, and device settings in a usable state.
+
+26. App removal, suspension, and discontinued development
+
+The App, any feature, Premium feature, subscription offering, calculation model, screen, content, or development of the App may be modified, suspended, discontinued, removed from sale, or removed from the App Store at any time, with or without prior notice and with or without stating a reason.
+
+The developer may stop maintaining, updating, supporting, or developing the App at any time.
+
+The developer cannot be held responsible for loss, inconvenience, incompatibility, unavailable features, subscription limitations, data issues, business losses, photography losses, planning losses, travel losses, educational losses, or other consequences caused by the App being removed from sale, removed from the App Store, suspended, discontinued, unsupported, or no longer developed.
+
+If subscriptions are affected by App Store availability, billing, cancellation, refund, or renewal status, those processes are managed by Apple App Store and StoreKit.
+
+27. Updates and changes to the App
+
+The developer may update, modify, improve, limit, suspend, remove, replace, rename, discontinue, or stop supporting any part of the App, including free features, Premium features, design, limits, workflows, calculation models, subscription offerings, app content, and app behavior.
+
+Features may change or become unavailable due to technical, legal, App Store, Apple policy, performance, privacy, security, business, product, or compliance reasons.
+
+The developer cannot be held responsible for loss, inconvenience, incompatibility, data issues, unavailable features, subscription limitations, business losses, photography losses, planning losses, travel losses, educational losses, or other consequences caused by app updates, feature changes, support being stopped, App Store removal, Apple policy changes, iOS updates, or discontinued functionality.
+
+28. User responsibility
+
+You are responsible for:
+
+* Using the App lawfully
+* Managing your device and Apple ID
+* Managing iCloud, backup, and storage settings
+* Managing App Store subscriptions
+* Keeping your device updated
+* Keeping your own backups of important data
+* Reviewing app outputs before relying on them
+* Verifying important astronomical, observation, photography, travel, or professional information through appropriate sources
+* Granting or denying permissions carefully
+* Entering accurate saved locations and coordinates
+* Understanding that deleting the App may affect local data
+* Understanding that Apple-controlled systems may affect payments, subscriptions, location, notifications, backups, device behavior, and App Store behavior
+
+29. Intellectual property
+
+The App, including its design, interface, structure, code, text, feature organization, names, graphics, calculations, workflows, and original content, is owned by the developer or used with appropriate rights.
+
+You may not copy, reproduce, modify, distribute, imitate, extract, reverse engineer, or create derivative works from the App except as expressly permitted by applicable law.
+
+Nothing in these Terms grants you ownership of the App or its intellectual property.
+
+30. Force majeure
+
+The developer cannot be held responsible for failures, interruptions, delays, data issues, service issues, unavailable features, inaccurate results, notification issues, payment issues, subscription issues, or App Store issues caused by events outside the developer’s control, including natural disasters, internet outages, governmental actions, legal restrictions, platform restrictions, Apple service issues, security incidents, labor disruptions, war, civil unrest, pandemics, power outages, infrastructure failures, atmospheric or environmental conditions, or other force majeure events.
+
+31. Privacy
+
+Your use of the App is also governed by the App’s Privacy Policy.
+
+The Privacy Policy explains what data the App may process, how selected photo, location, local profile, local notifications, Apple-managed subscription/payment processes, and privacy rights may apply.
+
+32. Limitation of liability
+
+To the maximum extent permitted by applicable law, the developer cannot be held responsible for indirect, incidental, special, consequential, exemplary, punitive, economic, financial, business, academic, scientific, photography, travel, planning, reputational, emotional, or data-related damages arising from or related to your use of the App.
+
+This includes damages or losses related to:
+
+* Data loss
+* Missed lunar alerts
+* Delayed notifications
+* Failed notifications
+* Incorrect Moon phase information
+* Incorrect Moonrise or Moonset estimates
+* Incorrect altitude or azimuth estimates
+* Incorrect compass or direction output
+* Incorrect visibility estimates
+* Incorrect dark sky windows
+* Incorrect photography windows
+* Incorrect eclipse candidate outputs
+* Location inaccuracies
+* Sensor inaccuracies
+* Time zone errors
+* Device date/time errors
+* Weather, clouds, terrain, or local obstruction
+* Failed observation plans
+* Failed photography plans
+* Travel costs
+* Equipment costs
+* Business losses
+* Educational losses
+* Failed backup
+* Failed restore
+* Unavailable data
+* Insufficient storage
+* Subscription issues
+* Payment issues
+* Billing issues
+* Refund decisions
+* Tax or pricing issues
+* App Store or StoreKit issues
+* Apple ID issues
+* Device failure
+* iOS behavior
+* Permission settings
+* User mistakes
+* App deletion
+* App reset
+* Offline use
+* Feature unavailability
+* App updates
+* Migration failures
+* Removed Premium features
+* Removed or suspended app availability
+* Discontinued development
+* Apple service interruptions
+* Force majeure events
+
+The App is a lunar planning and educational tool and should not be relied upon as the sole source for important, safety-critical, legal, financial, medical, scientific, professional, navigation, aviation, maritime, travel-critical, or mission-critical decisions.
+
+
+33. Termination
+
+The developer may suspend or terminate your right to use the App if you violate these Terms, misuse the App, attempt to bypass subscription or security systems, violate applicable law, or use the App in a harmful, abusive, fraudulent, or rights-infringing way.
+
+You may stop using the App at any time by deleting it from your device.
+
+Deleting the App may not cancel active App Store subscriptions. Subscriptions must be managed through Apple.
+
+34. Changes to these Terms
+
+The developer may update these Terms from time to time.
+
+The updated Terms will show a new “Last updated” date. Continued use of the App after updated Terms become available means you accept the updated Terms.
+
+35. Contact
+
+For questions about these Terms:
+
+Ali Yiğit
+Email: [aliyigxt@icloud.com](mailto:aliyigxt@icloud.com)
